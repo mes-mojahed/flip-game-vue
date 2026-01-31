@@ -1,0 +1,68 @@
+.bg-game-container {
+  background-image: url(@/assets/images/bg-night.jpg);
+  background-size: cover;
+}
+
+.game-container {
+  gap: 2rem;
+  color: #fff;
+  display: grid;
+  padding-inline: 1rem;
+
+  @media (width > 768px) {
+    width: 440px;
+  }
+}
+
+.game-match-products {
+  gap: 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  .product-box {
+    cursor: pointer;
+    aspect-ratio: 1/1;
+  }
+}
+
+.flip-card-inner {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card.exact-active .flip-card-inner,
+.flip-card.active .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  border-radius: 0.5rem;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-front {
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.flip-card-back {
+  color: #eaeaea;
+  transform: rotateY(180deg);
+
+  img {
+    width: 100%;
+    border-radius: inherit;
+  }
+}

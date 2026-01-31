@@ -1,0 +1,84 @@
+* {
+  font-family: Shabnam;
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#app
+ {
+  height: 100%;
+}
+
+/* container */
+.container {
+  margin: auto;
+  padding-inline: 1rem;
+
+  @media (width > 1280px) {
+    max-width: 1440px;
+  }
+}
+
+/* shared classes */
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.pr-4 {
+  padding-right: 1rem;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.grid {
+  display: grid;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.flex-1 {
+  flex: 1 1 0;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.list-circle {
+  list-style: circle;
+}
+/* components */
+.btn {
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+
+  &.btn-warning {
+    background-color: #f1cf26;
+  }
+}

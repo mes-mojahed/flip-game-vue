@@ -1,0 +1,35 @@
+@font-face {
+  font-weight: 300;
+  font-style: normal;
+  font-family: Shabnam;
+  src: url('./weights/Shabnam-Thin-FD.ttf') format('ttf');
+}
+
+@font-face {
+  font-weight: 400;
+  font-style: normal;
+  font-family: Shabnam;
+  src: url('./weights/Shabnam-Light-FD.woff2') format('woff2');
+}
+
+@font-face {
+  font-weight: 500;
+  font-style: normal;
+  font-family: Shabnam;
+  src: url('./weights/Shabnam-FD.woff2') format('woff2');
+}
+
+
+@font-face {
+  font-weight: 600;
+  font-style: normal;
+  font-family: Shabnam;
+  src: url('./weights/Shabnam-Medium-FD.woff2') format('woff2');
+}
+
+@font-face {
+  font-weight: 700;
+  font-style: normal;
+  font-family: Shabnam;
+  src: url('./weights/Shabnam-Bold-FD.woff2') format('woff2');
+}
